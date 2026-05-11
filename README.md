@@ -113,16 +113,4 @@ stop_scheduler()    # call to stop it
 - The model is trained on SMS data, so it may occasionally misclassify newsletter-style emails. Adjust `CONFIDENCE_THRESHOLD` (e.g. raise to `0.85`) to reduce false positives.
 - Spam detection runs on subject + body text only. Attachments and sender reputation are not considered.
 
----
 
-## Security
-
-- Never commit your `.env` file or hardcode credentials in the notebook
-- Use App Passwords, not your main Gmail password
-- The notebook only requires IMAP access — it does not send any emails
-
----
-
-## License
-
-MIT — for personal and educational use.
